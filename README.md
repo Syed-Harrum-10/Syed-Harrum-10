@@ -13,7 +13,7 @@ Engineer with 1+ years of experience building production-grade web applications 
 ## I'm Currently Working On
 
 -  **C# / .NET — Developing backend applications and strengthening my understanding of ASP.NET Core &**
-   **Data Structures & Algorithms — Practicing problem-solving and algorithmic patterns**
+   **Data Structures Algorithms — Practicing problem-solving and algorithmic patterns**
 
 
 ---
