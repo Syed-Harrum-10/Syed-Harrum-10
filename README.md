@@ -6,13 +6,14 @@
 
 ## Who I Am
 
-Engineer with 1+ years of experience building production-grade web applications and DevOps pipelines. Currently working for a US-based company while mastering Data Structures & Algorithms.
+Engineer with 1+ years of experience building production-grade web applications and DevOps pipelines.
 
 ---
 
 ## I'm Currently Working On
 
--  **DSA** 
+-  **C# / .NET — Developing backend applications and strengthening my understanding of ASP.NET Core.
+Data Structures & Algorithms — Practicing problem-solving and algorithmic patterns.**
 
 
 ---
@@ -22,12 +23,15 @@ Engineer with 1+ years of experience building production-grade web applications 
 ### Languages & Frameworks
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![C#](https://shields.io)
+![.NET](https://shields.io)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+
 
 ### Databases
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
